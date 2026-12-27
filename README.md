@@ -10,6 +10,7 @@ Un proyecto chico cada día hábil y uno grande cada fin de semana, cada uno en 
 
 | Proyecto | Qué hace |
 |---|---|
+| [cazacarros](https://github.com/elandxdd007/cazacarros) | Busca carros usados baratos cerca tuyo y los ordena por la ganancia neta de arreglarlos y revenderlos: APIs oficiales + modo manual, alertas y panel web |
 | [Mini-SEAL](https://github.com/elandxdd007/mini-seal) | Investigación: réplica chica de *Self-Adapting Language Models* (Zweiger et al., 2025) en una GPU de laptop. Con Qwen2.5 de 0.5B y 1.5B, entrenar con el pasaje le gana a las notas que el modelo escribe solo; todo re-verificado |
 | [Panel de salud de la PC](https://github.com/elandxdd007/panel-salud) | Página local que muestra en vivo CPU, RAM, placa NVIDIA, discos, red y avisos |
 | [Cortador de silencios](https://github.com/elandxdd007/cortador-silencios) | Saca las pausas de un video o audio con FFmpeg, sin tocar el original |
