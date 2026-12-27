@@ -10,6 +10,7 @@ Un proyecto chico cada día hábil y uno grande cada fin de semana, cada uno en 
 
 | Proyecto | Qué hace |
 |---|---|
+| [Mini-SEAL](https://github.com/elandxdd007/mini-seal) | Investigación: réplica chica de *Self-Adapting Language Models* (Zweiger et al., 2025) en una GPU de laptop. Con Qwen2.5 de 0.5B y 1.5B, entrenar con el pasaje le gana a las notas que el modelo escribe solo; todo re-verificado |
 | [Panel de salud de la PC](https://github.com/elandxdd007/panel-salud) | Página local que muestra en vivo CPU, RAM, placa NVIDIA, discos, red y avisos |
 | [Cortador de silencios](https://github.com/elandxdd007/cortador-silencios) | Saca las pausas de un video o audio con FFmpeg, sin tocar el original |
 | [Vertical 9:16](https://github.com/elandxdd007/vertical-9-16) | Pasa un video horizontal a vertical para Shorts, Reels y TikTok |
@@ -18,8 +19,7 @@ Un proyecto chico cada día hábil y uno grande cada fin de semana, cada uno en 
 
 ## En curso
 
-**[Mini-SEAL](https://github.com/elandxdd007/mini-seal)**: una réplica chica de *Self-Adapting Language Models* (Zweiger et al., 2025). Un modelo de lenguaje (Qwen2.5-0.5B) escribe sus propias notas de estudio y se reentrena con ellas mediante LoRA. Medimos si así recuerda mejor lo que leyó.
-
+El próximo proyecto grande arranca este fin de semana.
 ## Otros proyectos
 
 | Proyecto | Qué es |
